@@ -42,7 +42,7 @@
   .app{max-width:1180px;margin:0 auto}
   .brand{display:flex;align-items:center;gap:12px;margin-bottom:clamp(20px,3vw,36px)}
   .brand .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 16px var(--accent)}
-  .brand b{font-weight:800;font-size:16px;letter-spacing:-.01em}
+  .brand h1{font-weight:800;font-size:16px;letter-spacing:-.01em;margin:0}
   .brand span{color:var(--dim);font-size:12px;font-family:var(--mono)}
   .brand .lang{margin-left:auto;display:flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;font-family:var(--mono);font-size:11px}
   .brand .lang button{background:none;border:0;color:var(--dim);border-radius:999px;padding:4px 10px;cursor:pointer;transition:.2s}
@@ -154,6 +154,7 @@
   .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:20px;font-size:11px;color:var(--dim);font-family:var(--mono);line-height:1.7}
   .foot kbd{background:var(--panel2);border:1px solid var(--line);border-radius:5px;padding:1px 6px;font-family:var(--mono)}
   .foot .csp{color:var(--faint)}
+  .foot a{color:inherit}
   .hidden{display:none}
 
   @media (max-width:520px){.meta{grid-template-columns:1fr 1fr}.meta #label{grid-column:1/-1}}
@@ -168,7 +169,7 @@
 <body>
 <div class="app">
   <div class="brand">
-    <span class="dot"></span><b>TLK&nbsp;Pass</b><span id="tag" data-t="tag">// secure password generator</span>
+    <span class="dot"></span><h1>TLK&nbsp;Pass</h1><span id="tag" data-t="tag">// secure password generator</span>
     <span class="lang"><button data-lang="tr" class="on">TR</button><button data-lang="en">EN</button></span>
   </div>
   <main class="grid">
@@ -253,7 +254,7 @@
     </section>
   </main>
   <div class="foot">
-    <div><span data-t="foot1">fully on-device</span> · <span data-t="foot2">no server</span> · <span class="csp">connect-src 'none'</span></div>
+    <div><span data-t="foot1">fully on-device</span> · <span data-t="foot2">no server</span> · <span class="csp">connect-src 'none'</span> · <a href="https://github.com/Talkdedsec/tlk-pass" data-t="src">source</a></div>
     <div><kbd>Enter</kbd> <span data-t="k1">reroll</span> · <kbd>Ctrl+C</kbd> <span data-t="k2">copy</span></div>
   </div>
 </div>
@@ -272,7 +273,7 @@ const I18N={
   en:{tag:"// secure password generator",ent:"entropy",crack:"crack",mChars:"Characters",mPhrase:"Passphrase",mPin:"PIN",
     oUp:"Uppercase",oLow:"Lowercase",oNum:"Digits",oSym:"Symbols",oAmb:"Exclude ambiguous",sep:"Separator",
     pCap:"Capitalize each word",pNum:"Append digits",count:"Count",autoclear:"Clear clipboard after 15s",
-    autoclearHint:"wipes the copied password",btn:"Generate",foot1:"fully on-device",foot2:"no server",
+    autoclearHint:"wipes the copied password",btn:"Generate",src:"source",foot1:"fully on-device",foot2:"no server",
     k1:"reroll",k2:"copy",copied:"Copied ✓",copiedAll:"All copied ✓",cleared:"Clipboard cleared",
     pick:"select at least one set",reroll:"Reroll",copy:"Copy",
     lv:["Weak","Fair","Good","Strong","Very Strong"],
@@ -280,7 +281,7 @@ const I18N={
   tr:{tag:"// güvenli şifre üreteci",ent:"entropi",crack:"kırılma",mChars:"Karakter",mPhrase:"Parola Cümlesi",mPin:"PIN",
     oUp:"Büyük harf",oLow:"Küçük harf",oNum:"Rakam",oSym:"Sembol",oAmb:"Karışanları hariç tut",sep:"Ayraç",
     pCap:"Her kelimeyi büyük başlat",pNum:"Sona rakam ekle",count:"Adet",autoclear:"Panoyu 15 sn sonra temizle",
-    autoclearHint:"kopyalanan şifreyi siler",btn:"Şifre Üret",foot1:"tamamı cihazında",foot2:"sunucu yok",
+    autoclearHint:"kopyalanan şifreyi siler",btn:"Şifre Üret",src:"kaynak",foot1:"tamamı cihazında",foot2:"sunucu yok",
     k1:"yenile",k2:"kopyala",copied:"Kopyalandı ✓",copiedAll:"Hepsi kopyalandı ✓",cleared:"Pano temizlendi",
     pick:"en az bir set seçin",reroll:"Yenile",copy:"Kopyala",
     lv:["Zayıf","Orta","İyi","Güçlü","Çok Güçlü"],
