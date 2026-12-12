@@ -42,7 +42,7 @@
   .app{max-width:1180px;margin:0 auto}
   .brand{display:flex;align-items:center;gap:12px;margin-bottom:clamp(20px,3vw,36px)}
   .brand .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 16px var(--accent)}
-  .brand b{font-weight:800;font-size:16px;letter-spacing:-.01em}
+  .brand h1{font-weight:800;font-size:16px;letter-spacing:-.01em;margin:0}
   .brand span{color:var(--dim);font-size:12px;font-family:var(--mono)}
   .brand .lang{margin-left:auto;display:flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;font-family:var(--mono);font-size:11px}
   .brand .lang button{background:none;border:0;color:var(--dim);border-radius:999px;padding:4px 10px;cursor:pointer;transition:.2s}
@@ -168,7 +168,7 @@
 <body>
 <div class="app">
   <div class="brand">
-    <span class="dot"></span><b>TLK&nbsp;Pass</b><span id="tag" data-t="tag">// secure password generator</span>
+    <span class="dot"></span><h1>TLK&nbsp;Pass</h1><span id="tag" data-t="tag">// secure password generator</span>
     <span class="lang"><button data-lang="tr" class="on">TR</button><button data-lang="en">EN</button></span>
   </div>
   <main class="grid">
