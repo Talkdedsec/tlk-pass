@@ -154,7 +154,6 @@
   .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:20px;font-size:11px;color:var(--dim);font-family:var(--mono);line-height:1.7}
   .foot kbd{background:var(--panel2);border:1px solid var(--line);border-radius:5px;padding:1px 6px;font-family:var(--mono)}
   .foot .csp{color:var(--faint)}
-  .foot a{color:inherit}
   .hidden{display:none}
 
   @media (max-width:520px){.meta{grid-template-columns:1fr 1fr}.meta #label{grid-column:1/-1}}
@@ -254,7 +253,7 @@
     </section>
   </main>
   <div class="foot">
-    <div><span data-t="foot1">fully on-device</span> · <span data-t="foot2">no server</span> · <span class="csp">connect-src 'none'</span> · <a href="https://github.com/Talkdedsec/tlk-pass" data-t="src">source</a></div>
+    <div><span data-t="foot1">fully on-device</span> · <span data-t="foot2">no server</span> · <span class="csp">connect-src 'none'</span></div>
     <div><kbd>Enter</kbd> <span data-t="k1">reroll</span> · <kbd>Ctrl+C</kbd> <span data-t="k2">copy</span></div>
   </div>
 </div>
@@ -273,7 +272,7 @@ const I18N={
   en:{tag:"// secure password generator",ent:"entropy",crack:"crack",mChars:"Characters",mPhrase:"Passphrase",mPin:"PIN",
     oUp:"Uppercase",oLow:"Lowercase",oNum:"Digits",oSym:"Symbols",oAmb:"Exclude ambiguous",sep:"Separator",
     pCap:"Capitalize each word",pNum:"Append digits",count:"Count",autoclear:"Clear clipboard after 15s",
-    autoclearHint:"wipes the copied password",btn:"Generate",src:"source",foot1:"fully on-device",foot2:"no server",
+    autoclearHint:"wipes the copied password",btn:"Generate",foot1:"fully on-device",foot2:"no server",
     k1:"reroll",k2:"copy",copied:"Copied ✓",copiedAll:"All copied ✓",cleared:"Clipboard cleared",
     pick:"select at least one set",reroll:"Reroll",copy:"Copy",
     lv:["Weak","Fair","Good","Strong","Very Strong"],
@@ -281,7 +280,7 @@ const I18N={
   tr:{tag:"// güvenli şifre üreteci",ent:"entropi",crack:"kırılma",mChars:"Karakter",mPhrase:"Parola Cümlesi",mPin:"PIN",
     oUp:"Büyük harf",oLow:"Küçük harf",oNum:"Rakam",oSym:"Sembol",oAmb:"Karışanları hariç tut",sep:"Ayraç",
     pCap:"Her kelimeyi büyük başlat",pNum:"Sona rakam ekle",count:"Adet",autoclear:"Panoyu 15 sn sonra temizle",
-    autoclearHint:"kopyalanan şifreyi siler",btn:"Şifre Üret",src:"kaynak",foot1:"tamamı cihazında",foot2:"sunucu yok",
+    autoclearHint:"kopyalanan şifreyi siler",btn:"Şifre Üret",foot1:"tamamı cihazında",foot2:"sunucu yok",
     k1:"yenile",k2:"kopyala",copied:"Kopyalandı ✓",copiedAll:"Hepsi kopyalandı ✓",cleared:"Pano temizlendi",
     pick:"en az bir set seçin",reroll:"Yenile",copy:"Kopyala",
     lv:["Zayıf","Orta","İyi","Güçlü","Çok Güçlü"],
