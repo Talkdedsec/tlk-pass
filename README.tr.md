@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="TLK Pass — çevrimdışı çalışan şifre üreteci, tek HTML dosyası, bağımlılık yok" width="100%">
+  <img src="assets/og.png" alt="TLK Pass — çevrimdışı çalışan şifre üreteci, tek HTML dosyası, bağımlılık yok" width="100%">
 </p>
 
 <p align="center">
