@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="TLK Pass — offline password generator, one HTML file, no dependencies" width="100%">
+  <img src="assets/og.png" alt="TLK Pass — offline password generator, one HTML file, no dependencies" width="100%">
 </p>
 
 <p align="center">
